@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sit-erp"
+version = "0.1.0"
+description = "ERP acadêmico para loja de informática e montagem de computadores"
+requires-python = ">=3.13"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["erp", "erp.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"erp.ui" = ["theme.css", "assets/*.png"]

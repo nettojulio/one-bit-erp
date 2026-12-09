@@ -1,0 +1,63 @@
+<style>
+/* Apenas classes próprias e chaves de containers documentadas pelo Streamlit. */
+.st-key-erp_shell {max-width:1440px;margin-inline:auto;}
+.st-key-erp_brandbar {padding-block:0.25rem 1rem;border-bottom:1px solid #2b374a;}
+.erp-user {text-align:right;overflow-wrap:anywhere;line-height:1.5;}
+.erp-user span {color:#ecf2fc;font-size:0.95rem;}
+.erp-user strong {font-weight:600;}
+.erp-user small {display:block;color:#a8b6ca;font-size:0.8rem;}
+@media (max-width:640px) {.erp-user {text-align:left;}}
+.st-key-erp_navigation {padding-block:0.25rem 1rem;border-bottom:1px solid #2b374a;margin-bottom:0.75rem;}
+.erp-brand {display:flex;align-items:center;gap:0.75rem;min-height:3rem;color:#ecf2fc;}
+.erp-brand-icon {width:3rem;height:3rem;border-radius:0.75rem;object-fit:contain;flex-shrink:0;}
+.erp-brand strong {font-size:1.2rem;letter-spacing:-0.03rem;}
+.erp-brand strong span {font-weight:400;color:#a0afc4;}
+.erp-brand small {display:block;color:#a0afc4;font-size:0.75rem;margin-top:0.1rem;}
+.erp-page-heading {margin-block:0.3rem 1.2rem;}
+.erp-page-heading h1 {font-size:2rem;line-height:1.2;font-weight:650;letter-spacing:-0.05rem;padding:0;margin:0.4rem 0;}
+.erp-page-heading p {font-size:0.95rem;color:#a0afc4;margin:0;max-width:75ch;}
+.erp-eyebrow {color:#a0afc4;text-transform:uppercase;letter-spacing:0.12em;font-size:0.7rem;font-weight:600;}
+.erp-status {display:inline-flex;align-items:center;border:1px solid #2b374a;border-radius:0.35rem;padding:0.3rem 0.65rem;color:#b7c5d8;background:#161e2e;font-size:0.75rem;}
+.erp-status-success {background:#1b3539;color:#84eddf;border-color:#275650;}
+.erp-status-warning {background:#332c23;color:#f4c57a;border-color:#655035;}
+[class*="st-key-erp_primary_"] button {color:#092723;}
+[class*="st-key-erp_primary_"] button p {color:inherit;}
+[class*="st-key-erp_summary_"] {padding:0.5rem 0 1rem;}
+[class*="st-key-erp_metric_"] {border-left:2px solid #2b374a;padding-left:0.9rem;}
+[class*="st-key-erp_panel_"] {background:#161e2e;}
+.st-key-erp_login {max-width:1040px;margin:1rem auto;padding:2rem 2.5rem;background:radial-gradient(ellipse at top right,#1b3540 0%,#161e2e 55%);border:1px solid #2b374a;border-radius:1.5rem;}
+.erp-login-title {font-size:2.35rem;letter-spacing:-0.06rem;line-height:1.15;color:#ecf2fc;margin:1.2rem 0 0.8rem;}
+.erp-login-copy {color:#a0afc4;max-width:55ch;margin:0 0 1.5rem;}
+.erp-login-modules {display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem;}
+.erp-login-modules span {padding:0.4rem 0.7rem;border:1px solid #2b374a;border-radius:0.4rem;color:#b7c5d8;font-size:0.8rem;}
+@media(max-width:640px) {
+ .erp-page-heading h1 {font-size:1.7rem;}
+ .erp-page-heading p {font-size:0.9rem;}
+ .st-key-erp_login {margin-top:1rem;padding:1.25rem;}
+ .erp-login-title {font-size:1.8rem;}
+}
+
+.erp-login-hero {text-align:center;padding:1.2rem 0 0.5rem;}
+.erp-login-title {font-size:clamp(2rem,4vw,2.8rem);font-weight:700;line-height:1.12;margin:1rem 0;}
+.erp-login-title span {color:#62e3d3;}
+.erp-login-copy {max-width:68ch;margin:0 auto;line-height:1.8;color:#bac7d9;}
+.erp-login-benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+.erp-login-benefits article {padding:1.2rem;border:1px solid #34475a;border-radius:0.9rem;background:#111b2ac4;}
+.erp-login-benefits article>span {color:#62e3d3;font-size:0.68rem;letter-spacing:0.12em;}
+.erp-login-benefits h2 {font-size:1rem;margin:0.7rem 0 0.5rem;color:#ecf2fc;}
+.erp-login-benefits p {font-size:0.85rem;line-height:1.65;color:#aabbd1;margin:0;}
+.st-key-erp_login_access {max-width:430px;margin:0.8rem auto 1rem;text-align:center;}
+.st-key-erp_login_access h2 {font-size:1.15rem;margin:0 0 0.5rem;}
+.st-key-erp_login_access p {font-size:0.85rem;color:#b7c5d8;}
+.st-key-erp_google_login {max-width:290px;margin:0.8rem auto;}
+.st-key-erp_google_login button {background:#fff;color:#1f1f1f;border:1px solid #747775;border-radius:999px;min-height:44px;gap:10px;padding:10px 12px;}
+.st-key-erp_google_login button p {color:#1f1f1f;font-size:14px;font-weight:500;}
+.st-key-erp_google_login button:hover {background:#f2f2f2;border-color:#747775;color:#1f1f1f;}
+.st-key-erp_google_login button:focus-visible {outline:3px solid #62e3d3;outline-offset:3px;}
+@media(max-width:640px) {
+ .erp-login-benefits {grid-template-columns:1fr;}
+ .erp-login-hero {padding:1.4rem 0;}
+ .st-key-erp_login {padding:1.25rem;}
+ .st-key-erp_login_access {width:100%;}
+}
+</style>

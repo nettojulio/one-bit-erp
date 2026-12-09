@@ -1,0 +1,26 @@
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#62E3D3"
+backgroundColor = "#0E1421"
+secondaryBackgroundColor = "#161E2E"
+textColor = "#ECF2FC"
+borderColor = "#2B374A"
+dataframeBorderColor = "#2B374A"
+dataframeHeaderBackgroundColor = "#1B2638"
+dataframeHeaderTextColor = "#B7C5D8"
+baseRadius = "0.625rem"
+buttonRadius = "0.5rem"
+font = "sans-serif"
+baseFontSize = 16
+metricValueFontSize = "1.75rem"
+headingFontSizes = ["2rem", "1.5rem", "1.15rem"]
+headingFontWeights = [650, 600, 550]
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
